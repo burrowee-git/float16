@@ -1,3 +1,3 @@
-module github.com/x448/float16
+module github.com/burrowee-git/float16
 
 go 1.11

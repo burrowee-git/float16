@@ -5,6 +5,8 @@
 [![Release](https://img.shields.io/github/release/x448/float16.svg?style=flat-square)](https://github.com/x448/float16/releases)
 [![License](http://img.shields.io/badge/license-mit-blue.svg?style=flat-square)](https://raw.githubusercontent.com/x448/float16/master/LICENSE)
 
+This is `burrowee-git/float16`, a fork of [`x448/float16`](https://github.com/x448/float16) v0.8.4 with the module path renamed to `github.com/burrowee-git/float16`.
+
 `float16` package provides [IEEE 754 half-precision floating-point format (binary16)](https://en.wikipedia.org/wiki/Half-precision_floating-point_format) with IEEE 754 default rounding for conversions. IEEE 754-2008 refers to this 16-bit floating-point format as binary16.
 
 IEEE 754 default rounding ("Round-to-Nearest RoundTiesToEven") is considered the most accurate and statistically unbiased estimate of the true result.
@@ -54,7 +56,7 @@ Unit tests in normal mode take about 1-2 minutes to check all 4+ billion float32
 Unit tests in short mode use a small subset (around 229 float32 inputs) and finish in under 0.01 second while still reaching 100% code coverage.
 
 ## Usage
-Install with `go get github.com/x448/float16`.
+Install with `go get github.com/burrowee-git/float16`.
 ```
 // Convert float32 to float16
 pi := float32(math.Pi)
@@ -73,7 +75,7 @@ if float16.PrecisionFromfloat32(pi) == float16.PrecisionExact {
 ## Float16 Type and API
 Float16 (capitalized) is a Go type with uint16 as the underlying state.  There are 6 exported functions and 9 exported methods.
 ```
-package float16 // import "github.com/x448/float16"
+package float16 // import "github.com/burrowee-git/float16"
 
 // Exported types and consts
 type Float16 uint16
