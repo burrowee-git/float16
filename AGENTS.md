@@ -7,7 +7,7 @@
 Burrowee cbor fork can depend on a module under the `burrowee-git` path. The
 only change from upstream is the module path (in `go.mod`, the two `_test.go`
 imports and the README's install and import lines), a README line naming the
-fork, and this manual.
+fork, this manual, and `.gitattributes` marking upstream's files vendored.
 
 - gh.account: `burrowee-git` (never bare `gh`; use the account-scoped wrapper).
 - Branches: `main` (cut origin) and `dev` (integration); project branches cut
@@ -22,6 +22,13 @@ fork, and this manual.
 - **Tags:** upstream tags are never imported. The fork's series is
   `v0.8.4-burrowee.N`, from `.1`, cut by the main session on the land's merge
   commit. A newer upstream base starts a new series named for it.
+- **Vendored marking.** Every upstream-origin path (`float16.go`,
+  `float16_test.go`, `float16_bench_test.go`, `.travis.yml`, `README.md`,
+  `LICENSE`, `go.mod`) is named in `.gitattributes` as `linguist-vendored`, so
+  `size-lint` and `comment-lint` skip it and upstream's comments and long test
+  functions stay. Files of ours (`AGENTS.md`, `CLAUDE.md`, `.gitattributes`)
+  are not marked, carry no comments, and keep to 1000 lines per file and 50 per
+  function.
 - **Never force-push a pushed project branch:** downstream modules pin its
   head's pseudo-version before the land.
 
