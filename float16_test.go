@@ -11,7 +11,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/x448/float16"
+	"github.com/burrowee-git/float16"
 )
 
 // wantF32toF16bits is a tiny subset of expected values
