@@ -1,0 +1,7 @@
+.travis.yml linguist-vendored
+LICENSE linguist-vendored
+README.md linguist-vendored
+float16.go linguist-vendored
+float16_bench_test.go linguist-vendored
+float16_test.go linguist-vendored
+go.mod linguist-vendored
